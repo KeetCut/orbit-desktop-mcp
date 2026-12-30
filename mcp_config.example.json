@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "orbit-desktop": {
+      "command": "uv",
+      "args": ["run", "--directory", "/absolute/path/to/orbit-desktop-mcp", "python", "server.py"]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+.uv-cache/
+uv.lock
+.env*
+mcp_config.json
