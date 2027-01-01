@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""Arrange Chrome, Gemini and Codex on the first workspace."""
+import subprocess
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from window_layout import WindowManager
+
+
+def run(args, timeout):
+    return subprocess.run(args, text=True, capture_output=True, timeout=timeout)
+
+
+if __name__ == "__main__":
+    try:
+        WindowManager(run).startup()
+    except (OSError, ValueError, RuntimeError, subprocess.TimeoutExpired) as exc:
+        sys.exit(str(exc))

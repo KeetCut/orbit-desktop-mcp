@@ -1,0 +1,11 @@
+[Unit]
+Description=Orbit shared Chrome DevTools hub
+
+[Service]
+ExecStart=%h/orbit-desktop-mcp/.venv/bin/python %h/orbit-desktop-mcp/cdp_hub.py
+UMask=0077
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=default.target
